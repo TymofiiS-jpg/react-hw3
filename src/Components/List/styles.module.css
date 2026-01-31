@@ -1,0 +1,20 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(215, 242, 252);
+}
+.list {
+  padding: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+.btn {
+  margin: 10px;
+  border-radius: 5px;
+  background-color: teal;
+  color: peachpuff;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}

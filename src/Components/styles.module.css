@@ -1,0 +1,21 @@
+.ratingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+.ratingContainer img {
+  margin-bottom: 10px;
+}
+.ratingContainer button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #67abc2;
+  color: white;
+  cursor: pointer;
+}
+.ratingContainer button:hover {
+  background-color: antiquewhite;
+}
